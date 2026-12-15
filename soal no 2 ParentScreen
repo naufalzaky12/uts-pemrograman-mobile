@@ -1,0 +1,9 @@
+@Composable
+fun ParentScreen() {
+    var teks by remember { mutableStateOf("") }
+
+    InputNama(
+        value = teks,
+        onValueChange = { teks = it }
+    )
+}
