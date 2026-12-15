@@ -1,0 +1,11 @@
+@Composable
+fun InputNama(
+    value: String,
+    onValueChange: (String) -> Unit
+) {
+    TextField(
+        value = value,
+        onValueChange = onValueChange,
+        label = { Text("Nama") }
+    )
+}
