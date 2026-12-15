@@ -1,0 +1,38 @@
+@Composable
+fun DaftarTugas() {
+    val daftarTugas = listOf(
+        "Membuat Makalah Android" to "15 November 2026",
+        "Mengerjakan Tugas Kotlin" to "20 November 2026"
+    )
+
+    LazyColumn {
+        items(daftarTugas) { tugas ->
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(8.dp)
+            ) {
+                Column(
+                    modifier = Modifier.padding(16.dp)
+                ) {
+                    Text(
+                        text = "Judul: ${tugas.first}",
+                        style = MaterialTheme.typography.titleMedium
+                    )
+
+                    Text(
+                        text = "Tanggal Pengumpulan: ${tugas.second}"
+                    )
+
+                    Button(
+                        onClick = {
+                            // Aksi untuk melihat detail tugas
+                        }
+                    ) {
+                        Text("Detail")
+                    }
+                }
+            }
+        }
+    }
+}
